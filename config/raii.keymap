@@ -111,7 +111,7 @@
             bindings = <
 &kp Q            &kp W         &kp E        &kp R            &kp T          &kp Y              &kp U           &kp I             &kp O         &kp P
 &hml LEFT_ALT A  &hml LCTRL S  &hml LGUI D  &hml_s LSHIFT F  &kp G          &kp H              &hmr_s RSHFT J  &hmr RIGHT_GUI K  &hmr RCTRL L  &hmr RIGHT_ALT SEMICOLON
-&kp Z            &kp X         &kp C        &kp V            &kp B          &kp N              &kp M           &kp COMMA         &kp DOT       &kp SLASH
+&kp Z            &kp X         &kp C        &kp V            &kp B          &kp N              &kp M           &kp COMMA         &kp DOT       &kp QUESTION
                                             &tcht 3 ESCAPE   &tcht 2 SPACE  &tcht 1 BACKSPACE  &tcht 5 ENTER
             >;
         };
